@@ -33976,5 +33976,12 @@
     "author": "sinaaxe",
     "description": "Fuzzy, out-of-order, and typo-tolerant granular search with line-level navigation across all Markdown files in the vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sinaaxe/ultra-search-plugin"
+  },
+  {
+    "id": "canvas-card-merger",
+    "name": "Canvas Card Merger",
+    "author": "Canvas Card Merger",
+    "description": "Merge an Obsidian Canvas into a single structured Markdown note.",
+    "repo": "TeddyCatDeath/canvas-card-merger"
   }
 ]
